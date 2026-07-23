@@ -1,0 +1,21 @@
+Transaction ID,Date,User ID,Book Title,Genre,Borrowing Duration (Days)
+T001,2026-01-05,U101,Python Basics,Education,7
+T002,2026-01-08,U102,Data Science Handbook,Education,12
+T003,2026-01-10,U103,Harry Potter,Fiction,10
+T004,2026-01-12,U104,Atomic Habits,Self Help,8
+T005,2026-01-15,U105,The Alchemist,Fiction,6
+T006,2026-02-02,U106,Rich Dad Poor Dad,Finance,14
+T007,2026-02-05,U107,Clean Code,Education,9
+T008,2026-02-10,U108,Think and Grow Rich,Self Help,11
+T009,2026-02-15,U109,Python Basics,Education,5
+T010,2026-03-01,U110,Harry Potter,Fiction,13
+T011,2026-03-05,U111,Deep Learning,Education,15
+T012,2026-03-08,U112,The Hobbit,Fantasy,9
+T013,2026-03-12,U113,Atomic Habits,Self Help,7
+T014,2026-03-15,U114,The Alchemist,Fiction,8
+T015,2026-04-01,U115,Clean Code,Education,10
+T016,2026-04-05,U116,Python Basics,Education,6
+T017,2026-04-10,U117,Rich Dad Poor Dad,Finance,12
+T018,2026-04-15,U118,Harry Potter,Fiction,11
+T019,2026-05-01,U119,Deep Learning,Education,14
+T020,2026-05-08,U120,The Hobbit,Fantasy,9
